@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="documentsummary.client/documentsummary.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="DocumentSummary.Server/DocumentSummary.Server.csproj" />
+</Solution>

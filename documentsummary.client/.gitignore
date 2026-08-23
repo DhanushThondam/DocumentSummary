@@ -1,0 +1,23 @@
+# Node & Frontend
+node_modules
+dist
+dist-ssr
+coverage
+*.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# .NET & Backend
+bin/
+obj/
+.vs/
+*.user
+*.suo
+appsettings.Development.json
+
+# IDEs & System
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
