@@ -12,5 +12,9 @@ FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
 WORKDIR /app
 EXPOSE 8080
 ENV ASPNETCORE_URLS=http://+:8080
+# Disabled file watcher in Docker to prevent exit status 139
+ENV DOTNET_HOSTBUILDER__RELOADCONFIGONCHANGE=false
+ENV DOTNET_USE_POLLING_FILE_WATCHER=true
+
 COPY --from=build /app/publish .
 ENTRYPOINT ["dotnet", "DocumentSummary.Server.dll"]
