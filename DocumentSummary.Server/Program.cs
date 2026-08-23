@@ -1,6 +1,9 @@
 var builder = WebApplication.CreateBuilder(args);
 
-// Enable CORS for Vercel / frontend clients
+// Register HttpClient for dependency injection
+builder.Services.AddHttpClient();
+
+// Enable CORS for frontend requests
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAll", policy =>
